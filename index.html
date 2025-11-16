@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>José G. Cadenas — Portafolio</title>
+  <meta name="description" content="Portafolio de José Gabriel Cadenas Zapata — Estudiante de Informática. Proyectos, habilidades y contacto." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand" aria-hidden="false">
+        <h1 class="name">José G. Cadenas</h1>
+        <p class="role">Estudiante de Informática — Frontend / Fullstack</p>
+      </div>
+
+      <nav class="nav" aria-label="Navegación principal">
+        <button id="themeToggle" class="icon-btn" aria-label="Alternar tema">🌓</button>
+        <a href="#projects">Proyectos</a>
+        <a href="#about">Sobre mí</a>
+        <a href="#contact">Contacto</a>
+        <a class="btn-outline" href="assets/cv.pdf" download>Descargar CV</a>
+        <button id="menuBtn" class="menu-btn" aria-label="Abrir menú">☰</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-left">
+          <div class="badge">Estudiante · Frontend / Fullstack</div>
+          <h2 class="hero-title">Hola, soy <strong>José Gabriel</strong></h2>
+          <p class="lead">Desarrollo interfaces accesibles y sistemas backend; me gusta convertir ideas en productos funcionales.</p>
+
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="#projects">Ver proyectos</a>
+            <a class="btn btn-ghost" href="https://github.com/joseCadenasZapata" target="_blank" rel="noopener">Mi GitHub</a>
+          </div>
+
+          <ul class="quick-info">
+            <li><strong>Email:</strong> <a href="mailto:jogacaz10@gmail.com">jogacaz10@gmail.com</a></li>
+            <li><strong>Tel:</strong> <a href="tel:+584128337989">0412-8337989</a></li>
+            <li><strong>Ubicación:</strong> Nueva Esparta, Villas De San Antonio</li>
+          </ul>
+        </div>
+
+        <aside class="hero-card">
+          <div class="avatar-card">
+            <img src="assets/img/avatar.jpeg" alt="Avatar José Gabriel Cadenas" class="avatar-img">
+            <div class="avatar-info">
+              <h4>José Gabriel Cadenas</h4>
+              <p>Lic. en Informática (8vo semestre)</p>
+              <a class="btn small" href="assets/cv.pdf" download>Descargar CV</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects">
+      <div class="container">
+        <h3 class="section-title">Proyectos</h3>
+        <p class="section-sub">Proyectos Destacados.</p>
+
+        <div class="projects-grid" id="projectsGrid" aria-live="polite">
+          <!-- Las tarjetas se generan dinámicamente desde js/scripts.js -->
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="container about-inner">
+        <div class="about-text">
+          <h3 class="section-title">Sobre mí</h3>
+          <p class="lead">Profesional dedicado con gran entusiasmo por aprender nuevas habilidades de programación, comprometido con resultados y mejora continua.</p>
+
+          <div class="skills-grid">
+            <div class="skill-card">
+              <h4>Lenguajes</h4>
+              <div class="skill-chips">
+                <span class="chip">C</span><span class="chip">C++</span><span class="chip">Python</span><span class="chip">Racket</span><span class="chip">Java</span><span class="chip">Rust</span>
+              </div>
+            </div>
+
+            <div class="skill-card">
+              <h4>Web & Frontend</h4>
+              <div class="skill-chips">
+                <span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">TypeScript</span><span class="chip">React</span><span class="chip">Angular</span>
+              </div>
+            </div>
+
+            <div class="skill-card">
+              <h4>Bases de datos</h4>
+              <div class="skill-chips">
+                <span class="chip">MySQL</span><span class="chip">PostgreSQL</span><span class="chip">phpMyAdmin</span>
+              </div>
+            </div>
+
+            <div class="skill-card">
+              <h4>Metodologías</h4>
+              <div class="skill-chips">
+                <span class="chip">SCRUM</span><span class="chip">PUD</span>
+              </div>
+            </div>
+          </div>
+
+          <h4 style="margin-top:22px">Formación</h4>
+          <div class="education-timeline">
+            <div class="edu-item">
+              <div class="edu-year">Bachiller</div>
+              <div class="edu-body">
+                <strong>Bachiller en Ciencias</strong>
+                <div class="edu-meta">Unidad Educativa Maestra Argelia Laya</div>
+              </div>
+            </div>
+
+            <div class="edu-item">
+              <div class="edu-year">En curso</div>
+              <div class="edu-body">
+                <strong>Lic. en Informática</strong>
+                <div class="edu-meta">Universidad de Oriente — 8vo semestre</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h3 class="section-title">Contacto</h3>
+        <p>Email: <a href="mailto:jogacaz10@gmail.com">jogacaz10@gmail.com</a></p>
+        <p>Teléfono: <a href="tel:+584128337989">0412-8337989</a></p>
+        <p>Ubicación: Nueva Esparta, Villas De San Antonio</p>
+        <p>GitHub: <a href="https://github.com/joseCadenasZapata" target="_blank" rel="noopener">github.com/joseCadenasZapata</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 José G. Cadenas — Hecho con HTML, CSS y JavaScript</p>
+    </div>
+  </footer>
+
+  <script src="js/scripts.js"></script>
+</body>
+</html>
